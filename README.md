@@ -58,22 +58,25 @@ To bring these areas into one report that users can filter and explore.
 ## 🖼️ Screenshots / Demos
 
 ### Executive Summary
-![Executive Summary](screenshots/01_executive_summary.png)
+![Executive Summary](screenshots/01_executive_summary.png.png)
 
 ### Sales Performance
-![Sales Performance](screenshots/02_sales_performance.png)
+![Sales Performance](screenshots/02_sales_performance.png.png)
 
 ### Product Performance
-![Product Performance](screenshots/03_product_performance.png)
+![Product Performance](screenshots/03_product_performance.png.png)
 
 ### Advertising
-![Advertising](screenshots/04_advertising.png)
+![Advertising](screenshots/04_advertising.png.png)
 
 ### Customer
-![Customer](screenshots/05_customer.png)
+![Customer](screenshots/05_customer.png.png)
 
 ### Regional
-![Regional](screenshots/06_regional.png)
+![Regional](screenshots/06_regional.png.png)
+
+### Order & Delivery
+![Order and Delivery](screenshots/07_order_and_delivery.png.png)
 
 ### Order & Delivery
 ![Order and Delivery](screenshots/07_order_and_delivery.png)
