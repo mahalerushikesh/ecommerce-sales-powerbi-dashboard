@@ -77,4 +77,4 @@ To bring these areas into one report that users can filter and explore.
 
 
 ### Order & Delivery
-![Order and Delivery](screenshots/07_order_and_delivery.png)
+![Order and Delivery](screenshots/07_order_and_delivery.png.png)
